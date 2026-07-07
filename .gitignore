@@ -1,0 +1,10 @@
+*.apk
+_dpt_temp_extract/
+unpacked_dex/
+UnprotectApk/
+debug.keystore
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+error.log

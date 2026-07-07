@@ -1,0 +1,2 @@
+cryptography>=39.0.0
+androguard>=3.4.0
