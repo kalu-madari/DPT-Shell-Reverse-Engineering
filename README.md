@@ -39,6 +39,15 @@ An advanced automated tool designed to unpack and analyze Android applications p
 > [!NOTE]
 > Run `dpt_unpacker_gui.py` to launch the graphical user interface. The tool also operates in pure CLI mode via `dpt_unpacker.py` for headless environments.
 
+## 📦 Installation
+
+Clone the repository to your local machine:
+
+```bash
+git clone https://github.com/kalu-madari/DPT-Shell-Reverse-Engineering.git
+cd DPT-Shell-Reverse-Engineering
+```
+
 ---
 
 ## ⚙️ Prerequisites
